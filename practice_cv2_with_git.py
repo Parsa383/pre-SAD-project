@@ -7,7 +7,7 @@ cam=cv2.VideoCapture(0)
 while True:
     ret, frame=cam.read()
     if not ret:
-        break
+     break
 
     gray_frame=cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
     face_detected_faces=face_detect.detectMultiScale(gray_frame, scaleFactor=1.3, minNeighbors=5)
@@ -16,4 +16,4 @@ while True:
         
     cv2.imshow('Original Frame', frame)
     if cv2.waitKey(1) & 0xFF==ord('q'):
-        break
+     break

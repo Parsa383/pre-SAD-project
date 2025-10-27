@@ -16,4 +16,6 @@ while True:
         
     cv2.imshow('Original Frame', frame)
     if cv2.waitKey(1) & 0xFF==ord('q'):
+     cam.release()
+     cv2.destroyAllWindows()
      break

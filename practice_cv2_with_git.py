@@ -20,5 +20,5 @@ while True:
      cv2.destroyAllWindows()
      break
 
-cam.release()
+print("Code executed successfully.")
 

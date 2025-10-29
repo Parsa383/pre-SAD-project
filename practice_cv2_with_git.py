@@ -20,5 +20,5 @@ while True:
      cv2.destroyAllWindows()
      break
 
-print("Code executed successfully.")
+print("Code executed ")
 

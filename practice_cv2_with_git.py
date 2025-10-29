@@ -12,10 +12,13 @@ while True:
     gray_frame=cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
     face_detected_faces=face_detect.detectMultiScale(gray_frame, scaleFactor=1.3, minNeighbors=5)
     for (x, y, w, h) in face_detected_faces:
-        cv2.rectangle(frame, (x, y), (x+w, y+h), (255, 0, 0), 2)
+        cv2.rectangle(frame, (x, y), (x+w, y+h), (255, 0, 0), 5)
         
     cv2.imshow('Original Frame', frame)
     if cv2.waitKey(1) & 0xFF==ord('q'):
      cam.release()
      cv2.destroyAllWindows()
      break
+
+cam.release()
+
